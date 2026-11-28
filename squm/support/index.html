@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="index, follow">
+<title>SQUM Support</title>
+<meta name="description" content="Help with SQUM: Cross Canada: how to play, saving your game, purchases, refunds, ads and your account. Contact hello@gnarlyshaped.com.">
+<meta property="og:title" content="SQUM Support">
+<meta property="og:description" content="Help with SQUM: Cross Canada: how to play, saving your game, purchases, refunds, ads and your account.">
+<meta property="og:url" content="https://gnarlyshaped.com/squm/support/">
+<meta property="og:image" content="/og-image.png">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #000; --text: #ccc; --white: #fff; --dim: #333;
+    --soft: rgba(255, 255, 255, 0.55); --line: rgba(255, 255, 255, 0.12);
+    --font: 'Montserrat', system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); scroll-behavior: smooth; }
+  body {
+    margin: 0 auto; max-width: 720px; padding: 72px 20px 96px;
+    background: var(--bg); color: var(--text);
+    font: 15px/1.75 var(--font); -webkit-font-smoothing: antialiased;
+    overflow-wrap: anywhere;
+  }
+  a { color: var(--white); text-decoration-color: var(--dim); text-underline-offset: 3px; transition: text-decoration-color .3s; }
+  a:hover { text-decoration-color: var(--white); }
+  :focus-visible { outline: 1px solid var(--soft); outline-offset: 4px; }
+
+  /* Fading title, from the Gnarly Shaped logo */
+  .mark { display: inline-flex; flex-direction: column; margin: .58em 0 0; font-size: clamp(48px, 13vw, 88px);
+    font-family: 'Montserrat', sans-serif; font-weight: 800; line-height: 1.2; text-transform: uppercase; color: var(--white); }
+  .mark span { display: block; margin-top: -.58em;
+    -webkit-mask-image: linear-gradient(#000 65%, transparent 100%); mask-image: linear-gradient(#000 65%, transparent 100%); }
+  .kicker { margin: 4px 0 0; font-size: 11px; font-weight: 600; letter-spacing: .25em; text-transform: uppercase; color: var(--soft); }
+
+  nav { position: sticky; top: 0; z-index: 1; display: flex; gap: 8px; margin: 40px -20px 48px; padding: 14px 20px;
+    background: rgba(0, 0, 0, .85); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  nav a { padding: 6px 14px; border: 1px solid var(--dim); border-radius: 999px; font-size: 12px; font-weight: 600;
+    letter-spacing: .1em; text-decoration: none; color: var(--soft); transition: color .3s, border-color .3s; }
+  nav a:hover, nav a[aria-current] { color: var(--white); border-color: var(--white); }
+
+  h1 { margin: 0 0 6px; font-size: clamp(24px, 5vw, 32px); font-weight: 800; line-height: 1.3; color: var(--white); }
+  .meta { margin: 0 0 32px; font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--soft); }
+  h2 { margin: 48px 0 10px; padding-top: 20px; border-top: 1px solid var(--line);
+    font-size: 16px; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; color: var(--white); }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding: 0; list-style: none; }
+  li { position: relative; padding-left: 22px; margin-bottom: 8px; }
+  li::before { content: '—'; position: absolute; left: 0; color: var(--dim); }
+  strong { color: var(--white); font-weight: 600; }
+
+  /* Contact card */
+  .contact { margin: 0 0 16px; padding: 24px; border: 1px solid var(--line); border-radius: 20px; }
+  .contact p { margin: 0 0 16px; }
+  .contact .email { display: inline-block; margin-bottom: 16px; font-size: clamp(20px, 5vw, 26px); font-weight: 800; text-decoration: none; }
+  .btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px;
+    background: var(--white); color: #000; font-size: 14px; font-weight: 600; text-decoration: none; transition: background .3s; }
+  .btn:hover { background: #e0e0e0; }
+  .contact small { display: block; margin-top: 14px; font-size: 13px; color: var(--soft); }
+
+  /* Topic jump links */
+  .topics { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+  .topics li { margin: 0; padding: 0; }
+  .topics li::before { content: none; }
+  .topics a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border: 1px solid var(--dim);
+    border-radius: 999px; font-size: 13px; font-weight: 500; text-decoration: none; color: var(--text); transition: color .3s, border-color .3s; }
+  .topics a:hover { color: var(--white); border-color: var(--white); }
+
+  /* Questions */
+  section { scroll-margin-top: 72px; }
+  details { border-bottom: 1px solid var(--line); }
+  summary { position: relative; display: block; padding: 16px 36px 16px 0; cursor: pointer; list-style: none;
+    font-size: 15px; font-weight: 600; line-height: 1.5; color: var(--white); }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
+    font-size: 20px; font-weight: 400; color: var(--soft); transition: transform .3s; }
+  details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+  details > div { padding: 0 0 8px; }
+  section h2 + details { border-top: 0; }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div aria-hidden="true">
+  <div class="mark"><span>SQUM</span></div>
+  <p class="kicker">Support</p>
+</div>
+
+<nav aria-label="SQUM"><a href="/squm/support/" aria-current="page">Support</a><a href="/squm/privacy/">Privacy</a><a href="/squm/terms/">Terms</a></nav>
+
+<main>
+<h1>SQUM Support</h1>
+<p class="meta">SQUM: Cross Canada · Gnarly Shaped Inc.</p>
+
+<div class="contact">
+  <p>Something not working, a question about a purchase, or an idea for the game? Write to us. We read every message.</p>
+  <a class="email" href="mailto:hello@gnarlyshaped.com?subject=SQUM%20support">hello@gnarlyshaped.com</a><br>
+  <a class="btn" href="mailto:hello@gnarlyshaped.com?subject=SQUM%20support">Email support</a>
+  <small>Or tap <strong>Feedback</strong> in the game. It opens your mail app with the game version and your device's system version already filled in, which helps us find the problem faster.</small>
+</div>
+
+<h2>Topics</h2>
+<ul class="topics">
+  <li><a href="#playing">Playing</a></li>
+  <li><a href="#save">Saving your game</a></li>
+  <li><a href="#purchases">Purchases and refunds</a></li>
+  <li><a href="#ads">Ads</a></li>
+  <li><a href="#account">Account and data</a></li>
+  <li><a href="#contact">Writing to us</a></li>
+</ul>
+
+<section id="playing">
+<h2>Playing</h2>
+
+<details>
+  <summary>How do I play?</summary>
+  <div>
+    <p>Every board has one target number. Drag across tiles to draw each rectangle whose tiles add up to the target. A single tile can be a rectangle too, and rectangles may overlap. Draw a rectangle again to remove it.</p>
+    <p>When you think you've found them all, tap <strong>Done</strong>. The board is solved when every rectangle is drawn and none is wrong.</p>
+  </div>
+</details>
+
+<details>
+  <summary>What happens when I give a wrong answer?</summary>
+  <div>
+    <p>A wrong answer breaks one of your three hearts. If you run out, you can use a <strong>Revive</strong> to refill your hearts and keep your rectangles and time, or choose to watch a short ad to continue. You can also simply start the level again. Starting a level is always free.</p>
+  </div>
+</details>
+
+<details>
+  <summary>I'm stuck. What can help?</summary>
+  <div>
+    <p>The game has five helpers, and you start with three of each:</p>
+    <ul>
+      <li><strong>Nudge</strong> wiggles a tile inside a rectangle you haven't drawn yet.</li>
+      <li><strong>Spotlight</strong> shows a rectangle that doesn't add up, or outlines one you missed.</li>
+      <li><strong>Sum Lens</strong> shows the sum while you draw.</li>
+      <li><strong>Tally</strong> shows how many rectangles there are to find.</li>
+      <li><strong>Revive</strong> refills your hearts and keeps your rectangles and time.</li>
+    </ul>
+  </div>
+</details>
+
+<details>
+  <summary>How do stars and crowns work?</summary>
+  <div>
+    <p>Every level has three stars, which you can earn in any order, on any try: <strong>Steady</strong> for solving it in good time, <strong>Quick</strong> for solving it fast, and <strong>Clean</strong> for solving it with no wrong answer. Earn all three on your very first try and you get the <strong>First Try</strong> crown.</p>
+    <p>There's no time limit, so you can always come back to a level for the stars you missed.</p>
+  </div>
+</details>
+
+<details>
+  <summary>Can I play offline?</summary>
+  <div>
+    <p>Yes. Your progress is kept on your device, so you can play without a connection. Saving to our servers, purchases and the optional ad need the internet. The game syncs your save the next time you're online.</p>
+  </div>
+</details>
+</section>
+
+<section id="save">
+<h2>Saving your game</h2>
+
+<details>
+  <summary>Is my progress saved?</summary>
+  <div>
+    <p>Yes. The first time the game goes online it makes a guest account for you, with no name or email, and keeps your save on our servers as well as on your device.</p>
+    <p>A guest save can still be lost, for example if you lose your device, or uninstall the game on Android. To keep it safe, sign in with Apple or Google in <strong>Settings → Save progress</strong>.</p>
+  </div>
+</details>
+
+<details>
+  <summary>How do I move my game to a new phone or tablet?</summary>
+  <div>
+    <p>On your current device, sign in with Apple or Google in <strong>Settings → Save progress</strong>. Then install SQUM on the new device and sign in with the same account. Your levels, stars, coins and items come with you.</p>
+  </div>
+</details>
+
+<details>
+  <summary>I deleted and reinstalled the game. Where did my progress go?</summary>
+  <div>
+    <ul>
+      <li><strong>If you had signed in</strong> with Apple or Google, sign in again in <strong>Settings → Save progress</strong> and your save comes back.</li>
+      <li><strong>On iPhone and iPad</strong>, your guest login is kept in the device's Keychain, so a guest save usually comes back on its own after reinstalling.</li>
+      <li><strong>On Android</strong>, a guest login is removed when you uninstall the game. If you lost a guest save, email us and we'll see what we can do.</li>
+    </ul>
+  </div>
+</details>
+
+<details>
+  <summary>The game asked which save to keep. What does that mean?</summary>
+  <div>
+    <p>This happens when you sign in to an Apple or Google account that already has a SQUM save, while your device has a different one. You choose which save to keep. <strong>The other one is removed and can't be brought back</strong>, so pick carefully.</p>
+  </div>
+</details>
+</section>
+
+<section id="purchases">
+<h2>Purchases and refunds</h2>
+
+<details>
+  <summary>Is SQUM free?</summary>
+  <div>
+    <p>Yes, SQUM is free to play. You can buy coins, items and packs in the game if you want to, but you never have to. Prices are shown in the game before you buy and can differ by country.</p>
+  </div>
+</details>
+
+<details>
+  <summary>I paid but didn't get my coins or items.</summary>
+  <div>
+    <p>What you buy is normally added to your save right away. If it isn't:</p>
+    <ul>
+      <li>Make sure you're connected to the internet, then close and reopen the game.</li>
+      <li>If you play on more than one device, check that you're signed in to the same account you bought with.</li>
+      <li>Still missing? Email us with the <strong>receipt from the App Store or Google Play</strong> (it includes the order ID) and we'll put it right.</li>
+    </ul>
+  </div>
+</details>
+
+<details>
+  <summary>How do I get a refund?</summary>
+  <div>
+    <p>Purchases are made through the App Store or Google Play, so refunds are handled by Apple or Google under their own policies:</p>
+    <ul>
+      <li><strong>App Store</strong>: request a refund at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</li>
+      <li><strong>Google Play</strong>: follow Google's <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">refund steps</a>.</li>
+    </ul>
+    <p>We can't issue refunds ourselves because we never receive your payment details. Our <a href="/squm/terms/">Terms</a> have the details.</p>
+  </div>
+</details>
+
+<details>
+  <summary>Can I give coins or items to another player?</summary>
+  <div>
+    <p>No. Coins and items belong to your account and can't be transferred, sold or given to another player or account.</p>
+  </div>
+</details>
+</section>
+
+<section id="ads">
+<h2>Ads</h2>
+
+<details>
+  <summary>Does SQUM have ads?</summary>
+  <div>
+    <p>Only one, and it's optional. When you run out of hearts, you can choose to watch a short ad to continue the level. If you never choose to watch it, you'll never see an ad.</p>
+  </div>
+</details>
+
+<details>
+  <summary>I watched the ad but didn't get my reward.</summary>
+  <div>
+    <p>The reward is given only after the ad has played to the end, so an ad that was closed early or stopped loading doesn't count. Ads come from Google and sometimes aren't available. If that happens, try again a little later, or use a Revive instead.</p>
+  </div>
+</details>
+</section>
+
+<section id="account">
+<h2>Account and data</h2>
+
+<details>
+  <summary>How do I start over?</summary>
+  <div>
+    <p>Go to <strong>Settings → Reset all progress</strong>. This puts your save back to a fresh start.</p>
+  </div>
+</details>
+
+<details>
+  <summary>How do I sign out?</summary>
+  <div>
+    <p>Go to <strong>Settings → Save progress → Sign out</strong>. Your save stays on our servers, ready for the next time you sign in.</p>
+  </div>
+</details>
+
+<details>
+  <summary>How do I delete my account and data?</summary>
+  <div>
+    <p>If you're signed in, go to <strong>Settings → Save progress → Delete account</strong>. This permanently deletes your account and everything stored with it from our servers, including coins and items you bought. It can't be undone.</p>
+    <p>If you play as a guest and want your data deleted, email us from the game's Feedback row and we'll take care of it. Our <a href="/squm/privacy/">Privacy Policy</a> explains what we store and why.</p>
+  </div>
+</details>
+</section>
+
+<section id="contact">
+<h2>Writing to us</h2>
+<p>Email <a href="mailto:hello@gnarlyshaped.com?subject=SQUM%20support">hello@gnarlyshaped.com</a>, or tap <strong>Feedback</strong> in the game. To help us help you quickly, include:</p>
+<ul>
+  <li>Your device model (for example, iPhone 15 or Pixel 8)</li>
+  <li>The game version and your system version (Feedback in the game fills these in for you)</li>
+  <li>What happened, and what you expected to happen</li>
+  <li>The level or stage you were on, if it's about a puzzle</li>
+  <li>A screenshot or screen recording, if you can</li>
+  <li>For a purchase, the receipt or order ID from the App Store or Google Play</li>
+</ul>
+<p>Gnarly Shaped Inc.<br>
+Website: <a href="https://gnarlyshaped.com/squm">gnarlyshaped.com/squm</a></p>
+</section>
+</main>
+</body>
+</html>
