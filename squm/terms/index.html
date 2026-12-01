@@ -27,6 +27,9 @@
   :lang(ko) { --font: 'Montserrat', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
   :lang(zh-Hans) { --font: 'Montserrat', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif; }
   :lang(zh-Hant) { --font: 'Montserrat', 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; }
+  /* Korean wraps at spaces, not mid-word; Japanese and Chinese at phrase boundaries where supported */
+  main:lang(ko) { word-break: keep-all; }
+  main:lang(ja), main:lang(zh) { word-break: auto-phrase; line-break: strict; }
   * { box-sizing: border-box; }
   html { background: var(--bg); scroll-behavior: smooth; }
   body {
