@@ -1,4 +1,4 @@
-import{d as Ul,i as Gl,j as Vl,c as Wl,o as ql,a as k,v as Xl}from"./index-c0d4af54.js";const Yl="/dudungtak/logo.webp";/**
+import{d as Ul,i as Gl,j as Vl,c as Wl,o as ql,a as k,v as Xl}from"./index-b445bb18.js";const Yl="/dudungtak/logo.webp";/**
  * @license
  * Copyright 2010-2021 Three.js Authors
  * SPDX-License-Identifier: MIT
